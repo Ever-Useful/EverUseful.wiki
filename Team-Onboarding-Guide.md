@@ -89,7 +89,7 @@ Backend/
    Types: feat, fix, docs, style, refactor, test, chore
 
 3. **Pull Request Process**
-   - Create PR from your branch to main
+   - Create PR from your branch to Demo
    - Add description of changes
    - Request review from at least one team member
    - Address review comments
