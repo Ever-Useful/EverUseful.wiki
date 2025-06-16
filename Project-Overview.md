@@ -1,5 +1,3 @@
-## Project Overview
-
 ### What is AMOGH?
 AMOGH is a modern web application built with:
 - Frontend: React, TypeScript, Vite
