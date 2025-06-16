@@ -6,6 +6,7 @@ This guide will help you understand our project structure, development workflow,
 - [[Project Overview]]
 - [[Development Environment Setup]]
 - [[Code Structure]]
+- [[Coding Standards]]
 - [[Team Workflow]]
 - [[Communication Guidelines]]
 - [[Best Practices]]
