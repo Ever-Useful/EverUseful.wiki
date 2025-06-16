@@ -19,3 +19,16 @@
    - Address review comments
    - Merge only after approval
 
+### Development Process
+1. **Starting a New Task**
+   - Create a new branch from main
+   - Follow the branch naming convention
+   - Update documentation if needed
+
+2. **Code Review Guidelines**
+   - Review for functionality
+   - Check code style and formatting
+   - Verify TypeScript types
+   - Ensure proper error handling
+   - Check for performance implications
+
