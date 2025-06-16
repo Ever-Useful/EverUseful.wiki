@@ -9,4 +9,4 @@ This guide will help you understand our project structure, development workflow,
 - [[Team Workflow]]
 - [[Communication Guidelines]]
 - [[Best Practices]]
-- [[Useful Resources]]
+
